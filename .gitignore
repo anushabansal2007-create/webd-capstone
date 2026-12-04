@@ -1,6 +1,8 @@
+
 node_modules/
 .env
 dist/
+
 backend/uploads/*
 !backend/uploads/.gitkeep
 !backend/uploads/sample-document.pdf
